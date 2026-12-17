@@ -12,5 +12,5 @@
 * *Yakında:* Müşteri Kaybı (Churn) Analizi
 
 ## 📫 İletişim
-* **E-posta:** *miraykeceli@gmail.com*
+* **E-posta:** *miraykeceli53@gmail.com*
   

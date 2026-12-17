@@ -1,6 +1,6 @@
 # Merhaba, ben Miray Keçeli 👋
 
-4. sınıf **İstatistik** öğrencisiyim. Verinin arkasındaki örüntüleri ortaya çıkarmaya, istatistiksel modellemeye ve veriye dayalı iş kararları üretmeye odaklanıyorum. Veri analisti staj ve giriş seviyesi pozisyonları için aktif olarak portfolyomu geliştiriyorum.
+4\. sınıf **İstatistik** öğrencisiyim. Verinin arkasındaki örüntüleri ortaya çıkarmaya, istatistiksel modellemeye ve veriye dayalı iş kararları üretmeye odaklanıyorum. Veri analisti staj ve giriş seviyesi pozisyonları için aktif olarak portfolyomu geliştiriyorum.
 
 ## 🛠️ Teknik Yetkinlikler
 * **Programlama & Analiz:** Python (`pandas`, `numpy`, `statsmodels`, `scipy`, `matplotlib`), R, MATLAB
